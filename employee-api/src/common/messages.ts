@@ -1,0 +1,16 @@
+export const Messages = {
+    NAME_VALID: 'Name is required and must be a string',
+    EMAIL_VALID: 'Email must be a valid email address',
+    POSITION_VALID: 'Position is required and must be a string',
+    SALARY_VALID: 'Salary is required and must be a number',
+    EMAIL_EXISTS: 'Employee with this email already exists',
+    NOT_FOUND: 'No employees were found',
+    PAGE_LIMIT_POSITIVE: 'Page and limit must be positive numbers',
+    RETRIEVED_SUCCESS: 'Employee retrieved successfully',
+    RETRIEVED_FAILED: 'Failed to retrieve employees',
+    SEED_SECCESS: 'Employees seeded successfully!',
+    SEED_FAILED: 'Failed to seed employees',
+    CREATED_SUCCESS: 'Employee created successfully',
+    UPDATED_SUCCESS: 'Employee updated successfully',
+    DELETED_SUCCESS: 'Employee deleted successfully',
+};
